@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'">
+  <title>JESTER Connections</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="renderer.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Connections</h1>
+      <button type="button" id="refresh">Refresh devices</button>
+    </header>
+    <form id="settings">
+      <div class="row">
+        <label for="follower">Follower port</label>
+        <select id="follower" required></select>
+      </div>
+      <div class="row">
+        <label for="leader">Leader port</label>
+        <div class="port">
+          <select id="leader"></select>
+          <button type="button" id="swap">Swap roles</button>
+        </div>
+      </div>
+      <div class="row">
+        <span>Leader control</span>
+        <label class="checkbox"><input id="external" type="checkbox"> Handheld controller</label>
+      </div>
+      <div class="row">
+        <span>Camera</span>
+        <label class="checkbox"><input id="hikrobot" type="checkbox" checked> Record Hikrobot images</label>
+      </div>
+      <footer>
+        <p id="status" role="status">Checking USB ports…</p>
+        <button type="submit" id="launch" disabled>Open recorder</button>
+      </footer>
+      <p id="home-note" hidden>Both arms move to home when the recorder opens. Keep both workspaces clear.</p>
+    </form>
+  </main>
+</body>
+</html>

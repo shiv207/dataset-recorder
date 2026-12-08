@@ -1,0 +1,13 @@
+{
+  "name": "jester-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Desktop connection setup for the JESTER recorder",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "start": "node desktop/start.cjs"
+  },
+  "devDependencies": {
+    "electron": "45.6.1"
+  }
+}

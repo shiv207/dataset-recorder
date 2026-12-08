@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "episode_format": "jsonl+jpeg",
+  "robot_type": "dobot_magician",
+  "tool_type": "vacuum_suction_cup",
+  "cartesian_order": [
+    "x_mm",
+    "y_mm",
+    "z_mm",
+    "r_deg"
+  ],
+  "joint_order": [
+    "j1_deg",
+    "j2_deg",
+    "j3_deg",
+    "j4_deg"
+  ],
+  "action_type": "absolute_cartesian_target",
+  "source": "hardware",
+  "motion_source": "jester",
+  "camera_index": null,
+  "camera_name": "MV-CE050-30UC",
+  "camera_backend": "hikrobot_mvs",
+  "camera_intrinsics": null,
+  "camera_calibration_zoom": 1.0,
+  "image_size": [
+    480,
+    480
+  ],
+  "target_fps": 10,
+  "camera_enabled": true,
+  "max_pair_skew_s": 0.1,
+  "leader_port": "/dev/cu.usbserial-565A0109571",
+  "follower_port": "/dev/cu.usbserial-54320360971",
+  "instruction": "Pick up the yellow block and place it on top of the red block",
+  "success": true,
+  "started_at": "2026-12-08T11:17:39.242453+00:00",
+  "ended_at": "2026-12-08T11:18:41.542022+00:00",
+  "duration_s": 62.299569167007576,
+  "frame_count": 477,
+  "sample_count": 477,
+  "camera_zoom": 1.0,
+  "skipped_ticks": {
+    "no_new_robot_pose": 77,
+    "camera_robot_skew": 59,
+    "robot_unavailable": 9
+  },
+  "episode_number": 55
+}

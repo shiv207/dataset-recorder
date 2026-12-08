@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "episode_format": "jsonl+jpeg",
+  "robot_type": "dobot_magician",
+  "tool_type": "vacuum_suction_cup",
+  "cartesian_order": [
+    "x_mm",
+    "y_mm",
+    "z_mm",
+    "r_deg"
+  ],
+  "joint_order": [
+    "j1_deg",
+    "j2_deg",
+    "j3_deg",
+    "j4_deg"
+  ],
+  "action_type": "absolute_cartesian_target"
+}

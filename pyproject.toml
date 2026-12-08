@@ -1,0 +1,25 @@
+[project]
+name = "jester"
+version = "0.1.0"
+description = "JESTER dual Magician teleop — Dear PyGui console"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dearpygui>=2.3.1",
+    "numpy>=2.5.1",
+    "pydobot",
+    "pyserial>=3.5",
+]
+
+[project.optional-dependencies]
+recorder = [
+    "opencv-python-headless>=4.12",
+]
+
+[tool.uv.workspace]
+members = [
+    "pydobot-modified2",
+]
+
+[tool.uv.sources]
+pydobot = { workspace = true, editable = true }
