@@ -9,3 +9,4 @@ MvSdkLog/
 .env
 .env.*
 !.env.example
+/.axiom-cache/

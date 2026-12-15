@@ -6,6 +6,8 @@ JESTER establishes a real-time master-slave relationship between two Dobot Magic
 
 ![Teleop Workflow](git_assets/overview_1.png)
 
+The AXIOM experiments use this recorder's episode format for local Dobot simulation and learning. See [AXIOM commands and calibration](docs/axiom.md) and [measured progress](PROGRESS.md).
+
 ---
 
 ## Record demonstrations

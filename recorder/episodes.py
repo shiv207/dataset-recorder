@@ -181,7 +181,8 @@ class Episode:
         os.fsync(self._rows.fileno())
         self._rows.close()
         for image in (self.path / "frames").glob("*.jpg"):
-            with image.open("rb") as stream:
+            # Windows commits files through a writable descriptor.
+            with image.open("r+b") as stream:
                 os.fsync(stream.fileno())
         duration = max(ended_at, self.last_step_at) - self.started_at
         tool = settings["tool_type"]

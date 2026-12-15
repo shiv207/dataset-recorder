@@ -1,0 +1,23 @@
+[model]
+resolution = 256
+width = 224
+field = 32
+depth = 6
+groups = 8
+radius = 8
+horizon = 8
+backbone = "wave"
+gradient_checkpointing = false
+goal_head = true
+
+[training]
+data = [".axiom-cache/datasets/pick-v2"]
+output = ".axiom-cache/checkpoints/axiom-0"
+epochs = 30
+batch_size = 8
+accumulation = 4
+learning_rate = 0.0003
+weight_decay = 0.0001
+bf16 = true
+workers = 0
+seed = 608

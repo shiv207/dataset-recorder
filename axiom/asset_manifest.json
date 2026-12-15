@@ -1,0 +1,41 @@
+{
+  "asset": "Dobot Magician primitive tabletop twin",
+  "generator": "axiom.dobot_asset.write_urdf",
+  "importer": "Isaac Sim 6.1.0-rc.26 / isaacsim.asset.importer.urdf 3.11.10",
+  "sources": [
+    {
+      "repository": "https://github.com/Dobot-Arm/Magician_ROS",
+      "commit": "0bb0dc082596ebce4860212b21068a5c2210b096",
+      "license": "MIT at repository root",
+      "inspection": "ROS serial service definitions and vendor binaries. No robot description or meshes in this revision."
+    },
+    {
+      "repository": "https://github.com/Alreschas/dobot_magician_urdf",
+      "commit": "2b4eb7cc0d5399c162d6d5794c6b54e5cbcadca2",
+      "license": "Unspecified, package.xml lists TODO",
+      "inspection": "Optional local mesh-v1 visuals use base, four links and suction Collada geometry. Bake node matrices and rebase at the 20 and 27 degree source poses. Stretch the wrist X dimension from 60 to 70 mm and align the suction lip with the existing TCP. Retain estimated primitive inertias and collision proxies. Keep converted files local."
+    },
+    {
+      "repository": "https://github.com/maxosprojects/dobot-arm-CAD",
+      "commit": "f690c262b591ef6a88ab331089c8cad756304b71",
+      "license": "No license file found",
+      "inspection": "Inspected STEP header and assembly-space STL shafts. Axis42mm-1 to Axis30mm-1 centers span about 162 mm versus 147 mm on the Magician. Excluded from training."
+    }
+  ],
+  "geometry": {
+    "rear_link_m": 0.135,
+    "forearm_m": 0.147,
+    "flange_radial_offset_m": 0.07,
+    "cup_diameter_m": 0.02,
+    "cup_drop_from_flange_m": 0.06,
+    "nominal_vacuum_pressure_pa": 35000,
+    "base_width_m": 0.158
+  },
+  "modifications": [
+    "Generate primitive collision and visual geometry with estimated masses and shape-derived inertia.",
+    "Use a fixed base and four driven axes. Two mimic constraints cancel the accumulated wrist pitch.",
+    "Use the JESTER joint convention for FK and IK and a separate suction-lip frame for attachment.",
+    "Author the native surface-gripper constraint when assembling the tabletop scene."
+  ],
+  "unverified_physical_values": ["suction lip vertical offset", "table height", "link inertial distribution", "drive tuning", "seal efficiency and release dynamics"]
+}

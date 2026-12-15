@@ -1,0 +1,27 @@
+[package]
+title = "AXIOM Isaac Sim"
+version = "1.0.0"
+
+[dependencies]
+"isaacsim.simulation_app" = {}
+"isaacsim.core.simulation_manager" = {}
+"isaacsim.asset.importer.urdf" = {}
+"isaacsim.robot.schema" = {}
+"isaacsim.robot.surface_gripper" = {}
+"omni.kit.loop-isaac" = {}
+"omni.physics.physx" = {}
+
+[settings]
+app.vulkan = true
+app.settings.persistent = false
+app.settings.fabricDefaultStageFrameHistoryCount = 3
+app.renderer.resolution.width = 256
+app.renderer.resolution.height = 256
+exts."omni.kit.renderer.core".present.enabled = false
+telemetry.enableAnonymousData = false
+renderer.gpuEnumeration.glInterop.enabled = false
+rtx-transient.dlssg.enabled = false
+rtx.spg.enabled = true
+rtx.hydra.supportMultiTickRate = true
+rtx.rendering.perSensorTickTlas = true
+physics.autoPopupSimulationOutputWindow = false
